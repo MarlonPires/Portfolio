@@ -1,0 +1,353 @@
+/* 1. RESET E VARIÁVEIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --cor-texto: #ffffff;
+    --cor-dourada: #c5a059;
+    --cor-secundaria: #a1a1aa;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    /* O FUNDO É APLICADO AQUI PARA PEGAR NO SITE TODO */
+    background-image: url('/Imagens/background.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-color: #0f1720; /* Cor de segurança caso a imagem demore a carregar */
+    
+    color: var(--cor-texto);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* 2. CABEÇALHO */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000; /* Garante que o menu fique por cima de tudo */
+    
+    background-color: rgba(15, 23, 32, 0.4);
+    backdrop-filter: blur(12px); 
+    -webkit-backdrop-filter: blur(12px); 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 5%;
+    width: 100%;
+}
+
+.menu-principal ul {
+    list-style: none;
+    display: flex;
+    gap: 70px;
+}
+
+.menu-principal a {
+    text-decoration: none;
+    color: var(--cor-texto);
+    font-size: 1.05rem;
+    font-weight: 400;
+}
+
+.linha-amarela {
+    flex-grow: 1;
+    height: 2px;
+    background-color: var(--cor-dourada);
+    margin: 0 40px;
+}
+
+.logo-texto {
+    font-size: 1.05rem;
+}
+
+/* TIPOGRAFIA GERAL TÍTULOS */
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: 4rem;
+    line-height: 1.1;
+}
+
+/* 3. HERO (INÍCIO) */
+.hero {
+    min-height: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 80px; 
+    padding-bottom: 15px;
+    position: relative;
+}
+
+.hero-texto {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hello {
+    font-family: 'Inter', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 300;
+    color: var(--cor-dourada);
+    margin-bottom: -10px;
+    margin-left: 5px;
+}
+
+.nome-branco, .nome-dourado {
+    font-family: 'Oswald', sans-serif;
+    font-size: 7rem;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.nome-dourado {
+    color: var(--cor-dourada);
+    margin-bottom: 30px;
+}
+
+.btn-primario {
+    display: inline-block;
+    padding: 12px 145px;
+    border: 1px solid var(--cor-texto);
+    border-radius: 50px;
+    color: var(--cor-texto);
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 1.1rem;
+    transition: 0.3s;
+}
+
+.btn-primario:hover {
+    background-color: var(--cor-texto);
+    color: #000;
+}
+
+.hero-imagem {
+    width: 100%;
+    max-width: 350px;
+}
+
+.hero-imagem img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 7 / 10;
+    object-fit: cover;
+    border-radius: 50% / 40%; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+/* 4. SOBRE MIM */
+.sobre-mim {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 10%;
+    padding-bottom: 30px;
+}
+
+.sobre-texto {
+    max-width: 400px;
+}
+
+.asterisco {
+    font-size: 3rem;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.sobre-texto p {
+    font-size: 1.1rem;
+    margin-bottom: 30px;
+    
+}
+
+.linha-branca {
+    width: 150px;
+    height: 2px;
+    background-color: var(--cor-texto);
+}
+
+.sobre-imagem {
+    width: 100%;
+    max-width: 450px;
+}
+
+.sobre-imagem img {
+    padding-top: 20px;
+    width: 80%;
+    height: auto;
+    aspect-ratio: 5 / 7;
+    object-fit: cover;
+    border-radius: 50%;
+    align-items: center;
+}
+
+/* 5. PORTFÓLIO (MEU TRABALHO) */
+.portfolio {
+    padding: 40px 5%;
+    padding-bottom: 50px;
+}
+
+.portfolio h2 {
+    margin-bottom: 60px;
+    margin-left: 5%;
+}
+
+.grid-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 45px;
+    padding: 0 5%;
+}
+
+.projeto img {
+    width: 60%;
+    aspect-ratio: 3/4; /* Proporção de retrato */
+    object-fit: cover;
+    border-radius: 190px 190px 0 0; /* Formato de arco no topo */
+    margin-bottom: 15px;
+    filter: brightness(0.9);
+    transition: 0.3s;
+}
+
+.projeto:hover img {
+    filter: brightness(1.1);
+}
+
+.projeto p {
+    font-size: 1.1rem;
+    font-weight: 300;
+}
+
+/* 6. STACKS */
+.stacks {
+    padding: 50px 10%;
+}
+
+.stacks h2 {
+    margin-bottom: 40px;
+}
+
+.lista-stacks {
+    display: flex;
+    gap: 90px;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    margin-top: 4rem;
+    margin-bottom: 3rem;
+}
+
+.lista-stacks img {
+    height: auto;
+    max-height: 160px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* 7. FORMAÇÃO E EXPERIÊNCIA */
+.secao-formacao {
+    padding: 50px 10%;
+    display: flex;
+    flex-direction: column;
+}
+
+.formacao-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-self: flex-start;
+    margin-top: 50px;
+}
+
+.bloco-info h3 {
+    font-family: 'Inter', sans-serif;
+    font-weight: 400;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+}
+
+.bloco-info ul {
+    list-style-type: none;
+    padding-left: 30px;
+}
+
+.bloco-info li {
+    font-size: 1.1rem;
+    color: var(--cor-secundaria);
+    margin-bottom: 8px;
+    position: relative;
+}
+
+.bloco-info li::before {
+    content: "•";
+    color: var(--cor-texto);
+    position: absolute;
+    left: -20px;
+}
+
+/* 8. CONTATO E RODAPÉ */
+.redes-sociais {
+    display: flex;
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+
+
+.contato-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 10px;
+}
+
+.contato-item img {
+    width: 60px;
+    height: 60px;
+}
+
+.contato-item div {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contato-item a {
+    color: var(--cor-secundaria);
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+footer .copyright{
+    text-align: center;
+    padding: 20px 15%;
+    border-top: 1px solid #333;
+}
+
+footer {
+    padding: 10px 10%;
+}
+
+footer h2 {
+    line-height: 1;
+    margin-bottom: 60px;
+    padding-top: 30px;
+}

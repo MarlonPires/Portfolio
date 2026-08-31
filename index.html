@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Fontes do Google: Inter (Texto normal), Playfair Display (Títulos Serif), Oswald (Nome em destaque) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Oswald:wght@700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <title>Portfólio | Marlon Mendes</title>
+</head>
+<body>
+
+    <!-- CABEÇALHO E NAVEGAÇÃO -->
+    <header>
+        <nav class="menu-principal">
+            <ul>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#stacks">Stack</a></li>
+                <li><a href="#formacao">Formação</a></li>
+                <li><a href="#contato">Contato</a></li>
+                
+                
+            </ul>
+        </nav>
+        <div class="linha-amarela"></div>
+        <p class="logo-texto">Portfolio 2026</p>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        
+        <!-- SEÇÃO HERO -->
+        <section id="inicio" class="hero">
+            <div class="hero-texto">
+                <p class="hello animate__animated animate__fadeInDown">HELLO! I AM</p>
+                <h1 class="nome-branco animate__animated animate__fadeInLeft">MARLON</h1>
+                <h1 class="nome-dourado animate__animated animate__fadeInLeft animate__delay-1s">MENDES</h1>
+                <a href="#projetos" class="btn-primario animate__animated animate__fadeInUp animate__delay-1s">Fullstack</a>
+            </div>
+            
+            <div class="hero-imagem animate__animated animate__zoomIn">
+                <!-- Coloque a sua foto recortada ou deixe o CSS fazer o formato oval -->
+                <img src="/Imagens/Gemini_Generated_Image_71vazs71vazs71va.jpg" alt="Marlon Mendes">
+            </div>
+        </section>
+        <hr>
+
+        <!-- SEÇÃO SOBRE -->
+        <section id="sobre" class="sobre-mim">
+            <div class="sobre-texto">
+                <h2>Quem é o<br>Marlon?</h2>
+                <div class="asterisco">✻</div>
+                <p>Sou um profissional focado em dados, apaixonado por resolver problemas complexos. Crio soluções tecnológicas que trazem agilidade e inteligência para o dia a dia das empresas.</p>
+                <div class="linha-branca"></div>
+            </div>
+            <div class="sobre-imagem">
+                <img src="/Imagens/Notebook.jpg" alt="Trabalhando">
+            </div>
+        </section>
+        <hr>
+
+        <!-- SEÇÃO DE PROJETOS -->
+        <section id="projetos" class="portfolio">
+            <h2>Meu trabalho</h2>
+            
+            <div class="grid-projetos">
+                <!-- Projeto 1 -->
+                <article class="projeto" data-aos="fade-up">
+                    <img src="/Imagens/Notebook.jpg" alt="Projeto 1">
+                    <p>Branding / Identidade Visual</p>
+                </article>
+
+                <!-- Projeto 2 -->
+                <article class="projeto" data-aos="fade-up" data-aos-delay="200">
+                    <img src="/Imagens/Notebook.jpg" alt="Projeto 2">
+                    <p>Design de Interface (UI)</p>
+                </article>
+
+                <!-- Projeto 3 -->
+                <article class="projeto" data-aos="fade-up" data-aos-delay="400">
+                    <img src="/Imagens/Notebook.jpg" alt="Projeto 3">
+                    <p>Editorial</p>
+                </article>
+                
+            </div>
+        </section>
+        <hr>
+
+        <!-- SEÇÃO DE STACKS -->
+        <section id="stacks" class="stacks">
+            <h2>Minhas Stacks</h2>
+            <div class="lista-stacks">
+                <img src="/Imagens/logo_java.png" alt="Java" data-aos="zoom-in">
+                <img src="/Imagens/logo_python.png" alt="Python" data-aos="zoom-in" data-aos-delay="100">
+                <img src="/Imagens/logo_postgresql.png" alt="PostgreSQL" data-aos="zoom-in" data-aos-delay="200">
+                <img src="/Imagens/logo_git.png" alt="Git" data-aos="zoom-in" data-aos-delay="300">
+                <img src="/Imagens/logo_react.png" alt="React" data-aos="zoom-in" data-aos-delay="400">
+            </div>
+        </section>
+        <hr>
+        
+        <!-- SEÇÃO FORMAÇÃO E EXPERIÊNCIA -->
+        <section id="formacao" class="secao-formacao">
+            <h2>Minha Formação</h2>
+            
+            <div class="formacao-conteudo">
+                <div class="bloco-info">
+                    <h3>Formação</h3>
+                    <ul>
+                        <li>Análise e Desenvolvimento de Sistemas, Instituto Federal (Previsão 2027)</li>
+                        <li>Ciência da Computação, UFRGS (Incompleto)</li>
+                    </ul>
+                </div>
+                
+                <div class="bloco-info">
+                    <h3>Experiência Profissional</h3>
+                    <ul>
+                        <li>Desenvolvedor do app FinanIA (Propósito Partners), 2026</li>
+                        <li>Estágio em Tecnologia na Compass UOL, 2025</li>
+                        <li>Suporte ao Aluno na UFRGS, 2022 - 2023</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <hr>
+    </main>
+
+    <!-- RODAPÉ / CONTATO -->
+    <footer id="contato" class="contato">
+        <h2>Entre em<br>contato</h2>
+        
+        <div class="redes-sociais">
+            <div class="contato-item">
+                <div>
+                    <img src="/Imagens/logo_linkedin.png" alt="LinkedIn">
+                    <a href="https://www.linkedin.com/in/marlonmendes01" target="_blank">marlonmendes01</a>
+                </div>
+            </div>
+            
+            <div class="contato-item">
+                <div>
+                    <img src="/Imagens/logo_github.png" alt="GitHub">
+                    <a href="https://github.com/MarlonPires" target="_blank">MarlonPires</a>
+                </div>
+            </div>
+            
+            <div class="contato-item">
+                <div>
+                    <img src="/Imagens/logo_email.png" alt="Email">
+                    <a href="mailto:marlon_mendes@hotmail.com">marlon_mendes@hotmail.com</a>
+                </div>
+            </div>
+        </div>
+
+        <p class="copyright">&copy; 2026 Marlon Mendes. Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- JavaScript do AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Iniciando a biblioteca -->
+    <script>
+      AOS.init({
+        once: true, /* Garante que a animação aconteça apenas uma vez quando rolar para baixo */
+        duration: 800 /* Tempo de duração da animação em milissegundos */
+      });
+    </script>
+</body>
+</html>
